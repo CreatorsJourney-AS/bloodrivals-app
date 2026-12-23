@@ -34,4 +34,4 @@ uninstall first.
 
 © CreatorsJourney AS · [bloodrivals.com](https://www.bloodrivals.com)
 
-_Latest build: **v1.3.9 (build 23951)** — published 2026-12-22._
+_Latest build: **v1.3.9 (build 24122)** — published 2026-12-23._
